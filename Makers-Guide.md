@@ -16,6 +16,7 @@ This guide is about how to make your own M5ezWatch.
 
 * [M5Stack Library](https://github.com/m5stack/m5stack)
 * [M5ez](https://github.com/ropg/M5ez)
+* [M5ez Fork](https://github.com/kornel-schrenk/M5ez)
 * [ezTime](https://github.com/ropg/ezTime)
 * [RTClib](https://github.com/adafruit/RTClib)
 
