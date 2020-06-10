@@ -14,7 +14,7 @@ The [RTC unit]() is optional, but a very handy extension. It helps to keep the t
 
 ## Links
 
-* [Quick Start Guide]()
-* [Users Guide](/Users-Guide)
-* [Makers Guide](/Makers-Guide)
-* [RTC unit]() assembly
+* [Quick Start Guide](/kornel-schrenk/M5ezWatch/wiki/Quick-Start-Guide)
+* [Users Guide](/kornel-schrenk/M5ezWatch/wiki/Users-Guide)
+* [Makers Guide](/kornel-schrenk/M5ezWatch/wiki/Makers-Guide)
+* [RTC unit](/kornel-schrenk/M5ezWatch/wiki/RTC-unit) assembly
