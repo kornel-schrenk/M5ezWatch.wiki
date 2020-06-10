@@ -1,42 +1,42 @@
 # Home Screen
 
-[[/images/path/to/HomeScreen.png|]]
-[[/images/path/to/HomeScreenMinimal.png|]] 
-[[/images/path/to/HomeScreenNotifications.png|]]
-[[/images/path/to/HomeScreenUpdated.png|]] 
+[[/images/HomeScreen.png|]]
+[[/images/HomeScreenMinimal.png|]] 
+[[/images/HomeScreenNotifications.png|]]
+[[/images/HomeScreenUpdated.png|]] 
 
 # Menu
 
-[[/images/path/to/MainMenuStopwatch.png|]]
-[[/images/path/to/MainMenuAlarm.png|]]
-[[/images/path/to/MainMenuTimer.png|]]
-[[/images/path/to/MainMenuAbout.png|]]
-[[/images/path/to/MainMenuSettings.png|]] 
-[[/images/path/to/MainMenuBack.png|]]
+[[/images/MainMenuStopwatch.png|]]
+[[/images/MainMenuAlarm.png|]]
+[[/images/MainMenuTimer.png|]]
+[[/images/MainMenuAbout.png|]]
+[[/images/MainMenuSettings.png|]] 
+[[/images/MainMenuBack.png|]]
 
 # Stopwatch
 
-[[/images/path/to/StopwatchScreen.png|]] 
+[[/images/StopwatchScreen.png|]] 
 
 # Alarm
 
-[[/images/path/to/AlarmScreen.png|]]
-[[/images/path/to/AlarmScreenSelectDay.png|]]
-[[/images/path/to/AlarmScreenSelectOk.png|]]
-[[/images/path/to/AlarmScreenDayPicked.png|]]
+[[/images/AlarmScreen.png|]]
+[[/images/AlarmScreenSelectDay.png|]]
+[[/images/AlarmScreenSelectOk.png|]]
+[[/images/AlarmScreenDayPicked.png|]]
 
 # Timer
 
-[[/images/path/to/TimerScreen.png|]]
-[[/images/path/to/TimerScreenProgress.png|]]
+[[/images/TimerScreen.png|]]
+[[/images/TimerScreenProgress.png|]]
 
 # Settings
 
-[[/images/path/to/SettingsScreen.png|]]
-[[/images/path/to/SettingsScreenBrightness.png|]]
+[[/images/SettingsScreen.png|]]
+[[/images/SettingsScreenBrightness.png|]]
 
-[[/images/path/to/HomeScreenDark.png|]]
+[[/images/HomeScreenDark.png|]]
 
 # About
 
-[[/images/path/to/AboutScreen.png|]]
+[[/images/AboutScreen.png|]]
