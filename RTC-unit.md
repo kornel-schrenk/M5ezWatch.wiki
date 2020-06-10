@@ -1,0 +1,1 @@
+This page is about how to assemble the optional RTC - Real Time Clock - extension unit.
