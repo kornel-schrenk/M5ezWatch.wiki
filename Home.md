@@ -1,4 +1,4 @@
-[[/images/HomeScreenNotifications.png|]]
+[[/images/M5ezWatch.png|]]
 
 ## Motivation
 

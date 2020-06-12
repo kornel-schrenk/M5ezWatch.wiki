@@ -1,4 +1,4 @@
-### Motivation
+## Motivation
 
 When [M5ezWatch](https://github.com/kornel-schrenk/M5ezWatch) is turned on, it is expected to show the current time. Unfortunately it is not true, because if your device is turned off, it doesn't calculate the time duration. After a cold start [M5ezWatch](https://github.com/kornel-schrenk/M5ezWatch) has to connect to an available Wifi network first in order to be able to sync the time. what happens if there is no wifi connection around? The time remains out of sync...
 
@@ -8,7 +8,7 @@ The solution for this problem is a [Real Time Clock](https://en.wikipedia.org/wi
 
 This document explains how you can build your own.
 
-### First look
+## First look
 
 The fully assembled RTC Unit looks like this:
 
@@ -20,7 +20,7 @@ It can be connected to the main [M5ezWatch](https://github.com/kornel-schrenk/M5
 
 Again this is prototype - a more user friendly version yet to be built.
 
-### Build your own Unit
+## Build your own Unit
 
 Let's disassemble the prototype:
 
@@ -46,13 +46,13 @@ The wiring is done with [22AWG Solid Core](https://www.adafruit.com/product/1311
 
 The other pins of the 8 hole female header remains empty.
 
-### How to use it
+## How to use it
 
 Once your RTC Unit is ready just plug it into the *GROVE I2C port* of the [M5Stack ESP32 Basic Core](https://m5stack.com/collections/m5-core/products/basic-core-iot-development-kit). There is no additional change on the software side is needed. 
 
 You have to do an **Update** on the *Home Screen*! After that once you will turn off and then back on your [M5ezWatch](https://github.com/kornel-schrenk/M5ezWatch), the current time will be displayed without a Wifi sync.
 
-### Battery replacement
+## Battery replacement
 
 Please note that the required CR1220 battery is not part of the [Adafruit DS3231 Precision RTC Breakout](https://www.adafruit.com/product/3013) board. You have to buy it separately!
 
