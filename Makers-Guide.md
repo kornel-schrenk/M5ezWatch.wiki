@@ -1,8 +1,8 @@
-# Introduction
+## Introduction
 
-This guide helps to make your own **M5ezWatch**.
+This guide gathers the required *software* and *hardware* components for your [M5ezWatch](https://github.com/kornel-schrenk/M5ezWatch).
 
-# Required Hardware components
+## Required Hardware components
 
 * [M5Stack Development Board Watch Kit](https://m5stack.com/collections/m5-accessory/products/development-board-watch-kit-excluding-core)
 
@@ -16,14 +16,16 @@ One of the following ESP32 Core variants:
 * [Adafruit DS3231 Precision RTC Breakout](https://www.adafruit.com/product/3013)
 * [M5Stack 2.54mm Mini Proto Unit 70 Holes](https://m5stack.com/collections/m5-unit/products/mini-proto-board-unit)
 
-# Required Software components
+Please refer to the [RTC unit](/kornel-schrenk/M5ezWatch/wiki/RTC-unit) assembly guide in order to build one.
 
-## Development IDE
+## Required Software components
+
+### Development IDE
 
 * [Visual Studio Code](https://code.visualstudio.com/) 
 * [PlatformIO IDE](https://platformio.org/)
 
-## Arduino Libraries
+### Arduino Libraries
 
 * [M5Stack Library](https://github.com/m5stack/m5stack)
 * [M5ez](https://github.com/ropg/M5ez)
@@ -31,7 +33,7 @@ One of the following ESP32 Core variants:
 * [ezTime](https://github.com/ropg/ezTime)
 * [RTClib](https://github.com/adafruit/RTClib)
 
-## Software installation steps
+### Software installation steps
 
 1. Install [Visual Studio Code](https://code.visualstudio.com/)
 2. Install [PlatformIO](https://platformio.org/) IDE Visual Studio Code extension
