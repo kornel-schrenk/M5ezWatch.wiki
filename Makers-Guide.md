@@ -41,9 +41,9 @@ Please refer to the [RTC unit](/kornel-schrenk/M5ezWatch/wiki/RTC-unit) assembly
 4. In PlatformIO **Home -> Platforms** install the **Espressif 32** platform
 5. Install the required Arduino libraries in PlatformIO **Home -> Libraries**
 6. If present remove the [TinyWireM](https://github.com/adafruit/TinyWireM) Arduino Library
-7. Replace the [M5ez](https://github.com/ropg/M5ez) library with the [M5ez Fork](https://github.com/kornel-schrenk/M5ez) in the <USER_HOME>/.platformio/lib folder
+7. Replace the [M5ez](https://github.com/ropg/M5ez) library with the [M5ez Fork](https://github.com/kornel-schrenk/M5ez) in the *<USER_HOME>/.platformio/lib* folder
 8. Clone [M5ezWatch](https://github.com/kornel-schrenk/M5ezWatch)
 9. In PlatformIO **Home -> Projects** open the **M5ezWatch** project
-10. Connect your M5Stack Core / FIRE / GREY board to your computer
+10. Connect the M5Stack Core / FIRE / GREY board to the computer
 11. Build the **M5ezWatch** project
-12. Upload the **M5ezWatch** project to your M5Stack Core / FIRE / GREY board
+12. Upload the **M5ezWatch** project onto the connected M5Stack Core / FIRE / GREY board
