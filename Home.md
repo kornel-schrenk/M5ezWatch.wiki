@@ -8,15 +8,15 @@ The [M5Stack ESP32 Basic Core](https://m5stack.com/collections/m5-core/products/
 
 M5ezWatch is based on the [M5ez](https://github.com/ropg/M5ez) library. It provides a really good basis for M5Stack Core related development projects. During [M5ezWatch](https://github.com/kornel-schrenk/M5ezWatch) development I had to add some changes to the original library. The result can be found in my [fork](https://github.com/kornel-schrenk/M5ez). I plan to contribute these back to the original repository.
 
-[M5ez](https://github.com/ropg/M5ez) library depends on [ezTime](https://github.com/ropg/ezTime). It was used to handle all time related functionalities in this project, except the ability to keep the current time between device restarts. For that purpose I build a new [RTC unit](/kornel-schrenk/M5ezWatch/wiki/RTC-unit). 
+[M5ez](https://github.com/ropg/M5ez) library depends on [ezTime](https://github.com/ropg/ezTime). It was used to handle all time related functionalities in this project, except the ability to keep the current time between device restarts. For that purpose I used the official [M5Stack RTC Unit](https://shop.m5stack.com/collections/m5-sensor/products/real-time-clock-rtc-unit-hym8563), which is the replacement of the former custom made [RTC unit](/kornel-schrenk/M5ezWatch/wiki/RTC-unit). 
 
 ## Optional RTC unit
 
-The [RTC unit](/kornel-schrenk/M5ezWatch/wiki/RTC-unit) module is optional, but a very handy extension. It helps to keep the time between device turn off and on thanks to its built in battery. If it is not used, after a restart [M5ezWatch](https://github.com/kornel-schrenk/M5ezWatch) has to connect to the Wifi. The current time can be retrieved with the **Update** button.
+The [M5Stack RTC Unit](https://shop.m5stack.com/collections/m5-sensor/products/real-time-clock-rtc-unit-hym8563) module is optional, but a very handy extension. It helps to keep the time between device turn off and on thanks to its built in battery. If it is not used, after a restart [M5ezWatch](https://github.com/kornel-schrenk/M5ezWatch) has to connect to the Wifi. The current time can be retrieved with the **Update** button.
 
 ## Links
 
 * [Quick Start Guide](/kornel-schrenk/M5ezWatch/wiki/Quick-Start-Guide)
 * [Users Guide](/kornel-schrenk/M5ezWatch/wiki/Users-Guide)
 * [Makers Guide](/kornel-schrenk/M5ezWatch/wiki/Makers-Guide)
-* [RTC unit](/kornel-schrenk/M5ezWatch/wiki/RTC-unit) assembly
+* Custom made [RTC unit](/kornel-schrenk/M5ezWatch/wiki/RTC-unit) assembly
