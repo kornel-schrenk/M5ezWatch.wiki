@@ -12,6 +12,9 @@ One of the following ESP32 Core variants:
 * [M5Stack ESP32 GREY](https://m5stack.com/collections/m5-core/products/grey-development-core?variant=16804796006490)
 * [M5Stack M5Stack FIRE](https://m5stack.com/collections/m5-core/products/fire-iot-development-kit)
 
+*Optional* RTC - Real Time Clock - unit:
+* [M5Stack RTC Unit](https://shop.m5stack.com/collections/m5-sensor/products/real-time-clock-rtc-unit-hym8563)
+
 *Optional* custom made RTC - Real Time Clock - extension unit based on the followings:
 * [Adafruit DS3231 Precision RTC Breakout](https://www.adafruit.com/product/3013)
 * [M5Stack 2.54mm Mini Proto Unit 70 Holes](https://m5stack.com/collections/m5-unit/products/mini-proto-board-unit)
@@ -31,6 +34,7 @@ Please refer to the [RTC unit](/kornel-schrenk/M5ezWatch/wiki/RTC-unit) assembly
 * [M5ez](https://github.com/ropg/M5ez)
 * [M5ez Fork](https://github.com/kornel-schrenk/M5ez)
 * [ezTime](https://github.com/ropg/ezTime)
+* [M5Unit-RTC](https://github.com/m5stack/M5Unit-RTC)
 * [RTClib](https://github.com/adafruit/RTClib)
 
 ### Software installation steps
